@@ -1,9 +1,9 @@
-var hd;
-hd = "HD";
-console.log(hd);
+var x;
+x = "HD";
+console.log(x);
 
-var hd = "HD 236300";
-console.log(hd);
+var x = "HD 236300";
+console.log(x);
 
-var z;
-console.log(z)
+var y;
+console.log(y);
